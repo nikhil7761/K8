@@ -1,0 +1,7 @@
+Recreate -strategy 
+Rolling update default deployment strategy
+
+to apply changes we have command
+kubectl apply -f deploymentsmsapi.yaml
+
+kubectl set image deployment/sms-deployment \ nginx=nginx:1.9.1
